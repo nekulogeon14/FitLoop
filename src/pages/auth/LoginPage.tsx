@@ -13,7 +13,7 @@ export default function LoginPage() {
     else { setSession("m-001", "member"); navigate("/member/dashboard"); }
   }
   return <div className="login-page"><div className="login-card">
-    <div className="brand"><span className="brand-mark">F</span><span>FORM</span></div>
+    <div className="brand"><span className="brand-mark">F</span><span>itLoop</span></div>
     <p className="eyebrow">FITNESS JOURNAL</p><h1>Build consistency.<br/>Measure progress.</h1>
     <form onSubmit={login}>
       <label>Email<input name="email" type="email" defaultValue="member@example.com" required placeholder="member@example.com"/></label>

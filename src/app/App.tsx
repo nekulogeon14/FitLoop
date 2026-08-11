@@ -16,7 +16,7 @@ function Shell({ role }: { role: "member" | "admin" }) {
     : [["/admin/dashboard", "Admin Overview"]];
   return <div className="app-shell">
     <aside className="sidebar">
-      <div className="brand"><span className="brand-mark">F</span><span>FORM</span></div>
+      <div className="brand"><span className="brand-mark">F</span><span>itLoop</span></div>
       <p className="eyebrow">{role === "member" ? "MEMBER" : "ADMIN"}</p>
       <nav>{links.map(([to, label]) => <NavLink key={to} to={to}>{label}</NavLink>)}</nav>
       <button className="ghost-button logout" onClick={() => { logout(); navigate("/login"); }}>Sign out</button>
