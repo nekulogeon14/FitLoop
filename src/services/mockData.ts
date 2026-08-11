@@ -2,13 +2,13 @@ import type { DailyProgress, Member } from "../types/domain";
 
 const members: Member[] = [
   {
-    id: "m-001", name: "Alex Rivera", email: "member@example.com", role: "member",
+    id: "m-001", name: "Kimberly Gonzales", email: "member@example.com", role: "member",
     age: 31, sex: "male", heightCm: 168, currentWeightKg: 90.7,
     goal: "fat-loss", activityLevel: "moderate", averageDailySteps: 6200,
     targets: { calories: 2100, protein: 145, steps: 7500, workoutDays: 4 }
   },
   {
-    id: "m-002", name: "Jamie Cruz", email: "jamie@example.com", role: "member",
+    id: "m-002", name: "Nicole Ray Gonzales", email: "member2@example.com", role: "member",
     age: 29, sex: "female", heightCm: 160, currentWeightKg: 68,
     goal: "fat-loss", activityLevel: "light", averageDailySteps: 5400,
     targets: { calories: 1750, protein: 110, steps: 6500, workoutDays: 3 }
