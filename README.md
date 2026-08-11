@@ -71,3 +71,17 @@ After cloning:
 npm install
 npm run dev
 ```
+
+
+## Development and GitHub Pages
+
+Development uses `/` and GitHub Pages production uses `/FitLoop/` automatically.
+
+```bash
+npm install
+npm run dev
+```
+
+For GitHub Pages, set **Settings → Pages → Source → GitHub Actions** and push to `main`.
+
+The production base path is configured in `.env.production`.

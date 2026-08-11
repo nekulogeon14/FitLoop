@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && npm run copy-pages-fallback",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "test": "vitest run"
+    "test": "vitest run",
+    "copy-pages-fallback": "node scripts/copy-pages-fallback.mjs"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.0.0",
