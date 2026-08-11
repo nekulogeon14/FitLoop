@@ -1,0 +1,1 @@
+export default function StatusPill({ label }: { label: string }) { return <span className="status-pill">{label}</span>; }
